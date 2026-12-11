@@ -1,0 +1,561 @@
+<!doctype html><html><head><meta charset=utf8><meta name="robots" content="noindex"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>1727 Maple Ave Backup Package</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a stack of "pages" (white sheets on the RocketPlan bg) under a sticky claim bar, like the
+   package link an adjuster opens. Tokens from the RocketPlan Design System (Figma, 26 Sep 2026). */
+:root{
+  --purple:#9A00FF; --purple-2:#6D00E6; --purple-light:#F4E5FF;
+  --ink:#1E0D47; --ink-2:#5B476B; --muted:#777185;
+  --bg:#F3F3F6; --sheet:#FFFFFF; --line:#E8E7ED; --line-2:#D2CFDA;
+  --green:#007760; --green-2:#40C9AE; --green-light:#DCF5F0;
+  --warn:#FEAF3E; --warn-bg:#FFEFD3; --warn-bg-2:#FFFBF5; --warn-ink:#7A4B00;
+  --info:#0791FF; --red:#E82828;
+  --ir-a:#F9D423; --ir-b:#6B0F7B;
+  --sans:"IBM Plex Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;
+  --shadow:0 1px 2px rgba(30,13,71,.06),0 8px 24px rgba(30,13,71,.06);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --purple:#B866FF; --purple-2:#C98AFF; --purple-light:#2B1452;
+  --ink:#F1ECFA; --ink-2:#C9BFDC; --muted:#A79DB8;
+  --bg:#120A26; --sheet:#1C1134; --line:#2E2250; --line-2:#3C2F60;
+  --green:#5BD9BE; --green-2:#40C9AE; --green-light:#113A33;
+  --warn:#FEAF3E; --warn-bg:#3A2A10; --warn-bg-2:#2A2014; --warn-ink:#FFD58A;
+  --info:#5DB4FF; --red:#FF6B6B; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --purple:#B866FF; --purple-2:#C98AFF; --purple-light:#2B1452;
+  --ink:#F1ECFA; --ink-2:#C9BFDC; --muted:#A79DB8;
+  --bg:#120A26; --sheet:#1C1134; --line:#2E2250; --line-2:#3C2F60;
+  --green:#5BD9BE; --green-2:#40C9AE; --green-light:#113A33;
+  --warn:#FEAF3E; --warn-bg:#3A2A10; --warn-bg-2:#2A2014; --warn-ink:#FFD58A;
+  --info:#5DB4FF; --red:#FF6B6B; --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.3); color-scheme:dark}
+
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--purple-2)}
+h1,h2,h3,h4{margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0}
+.num{font-variant-numeric:tabular-nums}
+
+/* claim bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--sheet);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgba(30,13,71,.03)}
+.bar-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none}
+.brand img{height:26px;width:auto}
+.bar .claim{color:var(--muted);font-size:14px;min-width:0}
+.bar nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.bar nav a{font-size:13px;font-weight:500;color:var(--ink-2);text-decoration:none;padding:6px 10px;border-radius:999px}
+.bar nav a:hover,.bar nav a:focus-visible{background:var(--purple-light);color:var(--purple-2);outline:none}
+.bar nav a:focus-visible{box-shadow:0 0 0 2px var(--purple)}
+
+/* pages */
+.wrap{max-width:1080px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:24px}
+.page{background:var(--sheet);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:40px 44px;display:flex;flex-direction:column;gap:28px;scroll-margin-top:72px;min-width:0}
+@media(max-width:640px){.page{padding:24px 18px;gap:22px}}
+.page-foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:13px;margin-top:auto}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--purple-2)}
+.eyebrow.room{color:var(--purple-2)}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.title{font-size:40px;font-weight:700;letter-spacing:-.01em}
+@media(max-width:640px){.title{font-size:30px}}
+.sub{font-size:19px;color:var(--muted);margin-top:6px}
+.h2{font-size:28px;font-weight:700}
+@media(max-width:640px){.h2{font-size:24px}}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.head .meta{color:var(--muted);font-size:14px;text-align:right;max-width:46ch}
+@media(max-width:640px){.head .meta{text-align:left}}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+.rule-strong{height:2px;background:var(--ink);border:0;margin:0}
+
+/* facts grid */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px 32px}
+.fact .k{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.fact .v{font-size:17px;font-weight:500}
+.fact .v b{font-weight:700}
+.fact .v small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+
+/* contents table */
+.toc{width:100%;border-collapse:collapse;font-size:15px}
+.toc td{padding:12px 8px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.toc td:first-child{font-weight:700;white-space:nowrap;width:36px;color:var(--muted)}
+.toc td.name{font-weight:700;white-space:nowrap}
+.toc td.desc{color:var(--muted)}
+.toc td.st{text-align:right;white-space:nowrap}
+.toc a{color:inherit;text-decoration:none}
+.toc a:hover{color:var(--purple-2)}
+@media(max-width:640px){.toc td.name,.toc td{white-space:normal}}
+
+/* pills */
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.pill.ok{background:var(--green-light);color:var(--green)}
+.pill.warn{background:var(--warn-bg);color:var(--warn-ink)}
+.pill.info{background:var(--purple-light);color:var(--purple-2)}
+
+.notice{background:var(--warn-bg-2);border:1px solid var(--warn-bg);border-left:4px solid var(--warn);border-radius:8px;padding:14px 16px;font-size:15px;display:grid;gap:6px}
+.notice b{font-weight:700}
+.notice ul{margin:0;padding-left:18px}
+
+/* photo pairs */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.pair{grid-template-columns:1fr}}
+.ph{position:relative;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--bg);max-width:100%}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);color:#1E0D47;font-size:12px;font-weight:700;letter-spacing:.06em;padding:4px 9px;border-radius:6px}
+.ph .time{position:absolute;bottom:10px;right:10px;background:rgba(255,255,255,.92);color:#1E0D47;font-size:12px;padding:4px 8px;border-radius:6px}
+.ph .spot{position:absolute;bottom:10px;left:10px;background:rgba(255,255,255,.94);color:#1E0D47;font-size:12px;font-weight:700;padding:4px 8px;border-radius:6px}
+.ph.ir::after{content:"";position:absolute;top:10px;right:10px;bottom:10px;width:8px;border-radius:4px;background:linear-gradient(to bottom,#FFF4A3,#F9D423,#F28C28,#C0392B,#6B0F7B,#120A26)}
+.cap{display:flex;justify-content:space-between;gap:16px;margin-top:10px;font-size:15px}
+.cap .t b{color:var(--ink)}
+.cap .r{color:var(--muted);white-space:nowrap;font-size:14px}
+@media(max-width:640px){.cap{flex-direction:column;gap:4px}.cap .r{white-space:normal}}
+.pairs{display:flex;flex-direction:column;gap:26px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:640px){.grid3{grid-template-columns:1fr 1fr}}
+.grid3 .ph{aspect-ratio:3/4}
+.grid3 .c{font-size:13px;color:var(--muted);margin-top:6px}
+.grid3 .c b{color:var(--ink);font-weight:600}
+
+/* tables */
+.tbl-wrap{overflow-x:auto;min-width:0}
+table.log{width:100%;border-collapse:collapse;font-size:14.5px;min-width:560px}
+table.log th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 8px 10px 0;border-bottom:2px solid var(--ink);font-weight:600}
+table.log td{padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.log .r{text-align:right}
+table.log th.r{text-align:right}
+table.log td.d{color:var(--muted);white-space:nowrap}
+table.log td.val{font-weight:700;white-space:nowrap}
+table.log td.tgt,table.log td.mu{color:var(--muted);white-space:nowrap}
+table.log tr.miss td{background:var(--warn-bg-2)}
+table.log td .ok{color:var(--green);font-weight:700}
+table.log td .miss{color:var(--warn-ink);font-weight:600}
+
+/* two-up (chart + sketch) */
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:32px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two>div{min-width:0}
+.sect-h{font-size:17px;font-weight:700;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted);font-weight:400}
+.legend span::before{content:"";display:inline-block;width:16px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+svg.chart,svg.plan{width:100%;height:auto;display:block}
+.note{font-size:14px;color:var(--muted);margin-top:8px}
+.meters{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:12px}
+.meters .ph{aspect-ratio:1/1}
+.meters .c{font-size:12px;color:var(--muted);margin-top:5px}
+
+/* scope */
+table.scope{min-width:620px}
+table.scope td.cat{font-weight:700;color:var(--purple-2);white-space:nowrap}
+table.scope td.ev{color:var(--muted);white-space:nowrap}
+table.scope td.ev .gap{color:var(--warn-ink);font-weight:600;white-space:normal}
+.chip{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--purple-light);color:var(--purple-2)}
+.chip.done{background:var(--green-light);color:var(--green)}
+
+/* equipment cards */
+.equip{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.eq{border:1px solid var(--line-2);border-radius:10px;overflow:hidden;background:var(--sheet)}
+.eq .ph{aspect-ratio:4/3;border-radius:0}
+.eq .b{padding:12px 14px;display:grid;gap:4px;font-size:14px}
+.eq .b .n{font-weight:700;font-size:15px}
+.eq .b .s{color:var(--muted)}
+.eq .b .io{display:flex;justify-content:space-between;gap:8px;color:var(--ink-2)}
+.eq .b .days{font-weight:700;color:var(--green)}
+
+/* signatures */
+.sig-row{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:40px}
+@media(max-width:640px){.sig-row{grid-template-columns:1fr;gap:28px}}
+.sig .k{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.sig .line{border-bottom:2px solid var(--ink);height:92px;display:flex;align-items:flex-end;padding-bottom:4px}
+.sig .line svg{height:72px;width:auto;max-width:100%}
+.sig .who{margin-top:8px;font-weight:600}
+.sig .when{color:var(--muted);font-size:14px}
+.sig .pending{display:flex;gap:10px;align-items:center;background:var(--warn-bg-2);border:1px solid var(--warn);border-radius:8px;padding:10px 12px;font-size:14px;width:100%}
+.sig .pending::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--warn);flex:none}
+.terms{display:grid;gap:12px;font-size:15px;color:var(--ink-2);max-width:72ch}
+.terms p b{color:var(--ink)}
+.cert-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 32px}
+@media(max-width:640px){.cert-facts{grid-template-columns:1fr}}
+.stamp{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.stamp code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;background:var(--bg);padding:2px 6px;border-radius:4px;color:var(--ink)}
+.sample{font-size:13px;color:var(--muted);text-align:center;padding-bottom:24px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+
+<div class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#cover"><img src="assets/rocketplan-logo.png" alt="RocketPlan"></a>
+    <div class="claim">Claim WTR-2026-08841 · 1727 Maple Ave, Unit 107, Surrey BC</div>
+    <nav aria-label="Package sections">
+      <a href="#cover">Cover</a><a href="#loss">Loss</a><a href="#wa">Authorization</a><a href="#office">Home Office</a><a href="#rec">Rec Room</a><a href="#coc">Certificate</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap" id="pkg"></div>
+<p class="sample">Sample data for illustration · RocketPlan · rocketplan.ai</p>
+
+<script>
+/* ---------- the job, as captured in RocketPlan ---------- */
+const JOB = {
+  projectNo:'RP-2026-0311', claim:'WTR-2026-08841', type:'Residential water loss',
+  address:'1727 Maple Ave, Unit 107', city:'Surrey, BC', postal:'V3R 2K4',
+  customer:'Dana Whitfield', customerEmail:'dana.whitfield@example.com',
+  carrier:'Pacific Mutual', adjuster:'M. Okafor', adjusterEmail:'m.okafor@pacificmutual.example',
+  contractor:'Northshore Restoration Ltd.', pm:'Luis Ferreira',
+  lossDate:'September 2, 2026', cause:'Supply line failure in shared wall', category:1, cls:2,
+  start:'September 3, 2026', end:'September 8, 2026', equipOut:'September 7, 2026',
+  waSigned:'Sep 3, 2026 · 9:12 AM', cocSent:'Sep 26, 2026 · 3:44 PM', cocContractor:'Sep 26, 2026 · 3:42 PM',
+  generated:'September 26, 2026 · 3:44 PM', link:'reports.rocketplan.ai/p/7k2m9', target:16,
+  days:['Sep 3','Sep 4','Sep 5','Sep 6']
+};
+const ROOMS = [
+ { id:'office', name:'Home Office', dims:'13′ 9″ × 11′ 10″', L:13.75, W:11.83, floor:'carpet tile over subfloor', wall:'North wall (shared with Rec Room)',
+   pairs:[
+    {id:'O-01', time:'Sep 3, 9:26 AM', spot:17.4, wme:38, cap:'North wall, carpet tile at the baseboard. Carpet reads dry to the eye; IR shows the wet line along the full wall run.'},
+    {id:'O-02', time:'Sep 3, 9:28 AM', spot:18.1, wme:34, cap:'Same wall from the east corner. Saturation extends about 4 ft into the room from the shared wall.'},
+    {id:'O-03', time:'Sep 3, 9:31 AM', spot:18.6, wme:29, cap:'Doorway to the hall. Cool zone at the threshold where water tracked in along the shared wall.'}],
+   progress:[
+    {id:'O-04', album:'Daily progress', cap:'LGR dehumidifier DH-0412 placed, SE corner', when:'Sep 3, 10:40 AM'},
+    {id:'O-05', album:'Daily progress', cap:'Hygrometer check beside air mover AM-0217, W wall', when:'Sep 3, 10:42 AM'},
+    {id:'O-06', album:'Daily progress', cap:'Air mover AM-0231 at the north wall carpet edge', when:'Sep 3, 10:44 AM'}],
+   points:[{n:'N wall · drywall, 16 in AFF', meter:'Pin'},{n:'Floor · carpet tile & pad, N wall', meter:'Pin'},{n:'Subfloor · under carpet, N wall', meter:'Pin'}],
+   readings:[[38,52,44],[31,41,35],[22,29,24],[16,18,15]], rh:[68,52,44,39], temp:[20.5,22.1,23.0,23.4],
+   meterShots:[{id:'R-06',c:'Sep 3 · pin meter, MP2'},{id:'O-05',c:'Sep 3 · hygrometer, W wall'},{id:'O-06',c:'Sep 3 · air mover placed'},{id:'O-04',c:'Sep 3 · dehumidifier placed'}],
+   scope:[
+    ['WTR','Water extraction from carpet, heavy, up to 1 in',62,'SF',['O-01','IR O-01']],
+    ['WTR','Apply antimicrobial agent to subfloor and lower wall',98,'SF',['O-04']],
+    ['FCC','Tear out carpet tile and pad, bag for disposal',62,'SF',['O-01','O-02','O-04']],
+    ['FCC','Carpet tile, supply and install, match existing',62,'SF',['O-04']],
+    ['DRY','Detach baseboard for drying access, north wall',14,'LF',['O-01','IR O-01']],
+    ['DRY','Tear out wet drywall, 2 ft flood cut, north wall',8.5,'LF',['O-02','IR O-02']],
+    ['DRY','Drywall, hang, tape, finish, texture, north wall lower',17,'SF',['O-02']],
+    ['PNT','Seal and paint lower wall, two coats, north wall',17,'SF',['O-02']],
+    ['CLN','Final clean, home office',163,'SF',['O-12*']]],
+   equipment:[
+    {tag:'DH-0412', name:'LGR dehumidifier', photo:'O-04', place:'SE corner', in:'Sep 3, 10:40 AM', out:'Sep 7, 8:15 AM', days:4},
+    {tag:'AM-0217', name:'Axial air mover', photo:'O-05', place:'W wall, floor', in:'Sep 3, 10:42 AM', out:'Sep 7, 8:15 AM', days:4},
+    {tag:'AM-0231', name:'Axial air mover', photo:'O-06', place:'N wall, carpet edge', in:'Sep 3, 10:44 AM', out:'Sep 7, 8:15 AM', days:4}],
+   sketch:{wet:'top', mps:[[.3,.1],[.78,.1],[.08,.9]], eq:[['DH',.9,.88],['AM',.08,.5],['AM',.5,.12]], door:[0,.9]} },
+ { id:'rec', name:'Rec Room', dims:'17′ 1″ × 14′ 5″', L:17.08, W:14.42, floor:'vinyl tile on slab', wall:'East wall (shared with Home Office)',
+   pairs:[
+    {id:'R-01', time:'Sep 3, 9:48 AM', spot:18.8, wme:41, cap:'East wall from the entry, vinyl tile on slab. IR shows the wet band along the base of the wall shared with the home office; air mover already placed.'},
+    {id:'R-04', time:'Sep 3, 9:52 AM', spot:21.9, wme:36, cap:'Cove base at the east wall, monitoring point marked. Cool line below the base where water wicked into the drywall.'},
+    {id:'R-06', time:'Sep 3, 9:55 AM', spot:22.9, wme:33, cap:'Pin meter at monitoring point 2, 6 in above floor. Reading recorded to the drying log.'},
+    {id:'R-02', time:'Sep 3', cap:'East wall, additional angle. No caption recorded.'},
+    {id:'R-03', time:'Sep 3', cap:'East wall, additional angle. No caption recorded.'},
+    {id:'R-05', time:'Sep 3', cap:'East wall base, additional angle. No caption recorded.'}],
+   progress:[
+    {id:'R-07', album:'Damage assessment', cap:'Flood cut at the east wall: wet drywall removed to 2 ft, sheathing exposed', when:'Sep 3'},
+    {id:'R-08', album:'Damage assessment', cap:'Flood cut debris bagged at the east wall base', when:'Sep 3'},
+    {id:'R-09', album:'Daily progress', cap:'LGR dehumidifier DH-0418 placed, centre of room', when:'Sep 3, 10:55 AM'},
+    {id:'R-10', album:'Daily progress', cap:'Drying equipment running at the daily check', when:'Day 2'},
+    {id:'R-11', album:'Daily progress', cap:'Hygrometer check, east side of room', when:'Day 3'},
+    {id:'R-12', album:'Completion', cap:'Non-invasive meter on the east floor strip at completion', when:'Sep 7'}],
+   points:[{n:'E wall · drywall, 10 in AFF', meter:'Pin'},{n:'Floor · vinyl tile, E strip', meter:'Non-invasive'}],
+   readings:[[34,40],[27,32],[19,23],[null,null]], rh:[66,51,43,null], temp:[20.8,22.3,23.1,null],
+   meterShots:[{id:'R-06',c:'Sep 3 · pin meter, MP2'},{id:'R-11',c:'Day 3 · hygrometer'},{id:'R-12',c:'Sep 7 · non-invasive, E strip'},{id:'R-10',c:'Day 2 · equipment check'}],
+   scope:[
+    ['WTR','Water extraction from hard surface floor, east strip',67,'SF',['R-01','IR R-01']],
+    ['FNC','Remove vinyl cove base, east wall, for drying access',14.5,'LF',['R-04','IR R-04']],
+    ['DRY','Tear out wet drywall, 2 ft flood cut, east wall',14.5,'LF',['R-07','R-08']],
+    ['WTR','Apply antimicrobial agent to floor and lower wall',90,'SF',['R-08']],
+    ['DRY','Drywall, hang, tape, finish, east wall lower',28,'SF',['R-07']],
+    ['FNC','Vinyl cove base, supply and install, east wall',14.5,'LF',['R-04']],
+    ['CLN','Final clean, rec room',246,'SF',['R-12']]],
+   equipment:[
+    {tag:'DH-0418', name:'LGR dehumidifier', photo:'R-09', place:'Centre of room', in:'Sep 3, 10:55 AM', out:'Sep 7, 8:30 AM', days:4}],
+   sketch:{wet:'right', mps:[[.9,.3],[.9,.7]], eq:[['DH',.5,.5],['AM',.86,.9]], door:[.9,0]} }
+];
+
+/* ---------- derived numbers, so every count on the page comes from the data above ---------- */
+const area = r => Math.round(r.L*r.W);
+const lf = r => Math.round(2*(r.L+r.W));
+const photoCount = r => r.pairs.length*2 + r.progress.length;
+const totalPhotos = ROOMS.reduce((a,r)=>a+photoCount(r),0);
+const totalPairs  = ROOMS.reduce((a,r)=>a+r.pairs.length,0);
+const readingCount = r => r.readings.flat().filter(v=>v!=null).length + r.rh.filter(v=>v!=null).length;
+const totalReadings = ROOMS.reduce((a,r)=>a+readingCount(r),0);
+const scopeCount = ROOMS.reduce((a,r)=>a+r.scope.length,0);
+const units = ROOMS.flatMap(r=>r.equipment);
+const unitDays = units.reduce((a,u)=>a+u.days,0);
+const missingDays = r => JOB.days.filter((d,i)=>r.readings[i].every(v=>v==null));
+const fmtFt = ft => { const f=Math.floor(ft), i=Math.round((ft-f)*12); return i===12 ? `${f+1}′ 0″` : `${f}′ ${i}″`; };
+const photoSrc = id => `photos/${id}.jpg`;
+const esc = s => String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- small renderers ---------- */
+function foot(page){ return `<div class="page-foot"><span>Claim ${JOB.claim} · ${JOB.address} · Invoice Backup Package</span><span>${page}</span></div>`; }
+
+function pairBlock(p){
+  const spot = p.spot!=null ? `<span class="spot">Sp1 ${p.spot.toFixed(1)} °C</span>` : '';
+  const rd = p.spot!=null ? `<div class="r">Surface ${p.spot.toFixed(1)} °C · ${p.wme} % WME</div>` : '<div class="r">No reading attached</div>';
+  return `<div>
+    <div class="pair">
+      <div class="ph"><img src="${photoSrc(p.id)}" alt="${p.id} photo"><span class="tag">${p.id} · PHOTO</span><span class="time">${esc(p.time)}</span></div>
+      <div class="ph ir"><img src="${photoSrc(p.id+'-IR')}" alt="${p.id} thermal image"><span class="tag">${p.id} · IR</span>${spot}</div>
+    </div>
+    <div class="cap"><div class="t"><b>${p.id}</b> · ${esc(p.cap)}</div>${rd}</div>
+  </div>`;
+}
+
+function progressGrid(r){
+  return `<div class="grid3">${r.progress.map(p=>`<div><div class="ph"><img src="${photoSrc(p.id)}" alt="${p.id}"><span class="tag">${p.id}</span><span class="time">${esc(p.when)}</span></div><div class="c"><b>${esc(p.album)}</b> · ${esc(p.cap)}</div></div>`).join('')}</div>`;
+}
+
+function dryingTable(r){
+  const rows=[];
+  JOB.days.forEach((d,i)=>{
+    r.points.forEach((pt,j)=>{
+      const v=r.readings[i][j];
+      if(v==null){ rows.push(`<tr class="miss"><td class="d">${d}</td><td>${esc(pt.n)}</td><td class="mu">—</td><td class="r val"><span class="miss">not logged</span></td><td class="r tgt">${JOB.target} %</td><td class="r mu">—</td><td class="r mu">—</td></tr>`); return; }
+      const ok = v<=JOB.target;
+      rows.push(`<tr><td class="d">${d}</td><td>${esc(pt.n)}</td><td class="mu">${pt.meter}</td><td class="r val">${ok?`<span class="ok">${v} %</span>`:`${v} %`}</td><td class="r tgt">${JOB.target} %</td><td class="r mu">${r.rh[i]} %</td><td class="r mu">${r.temp[i].toFixed(1)} °C</td></tr>`);
+    });
+  });
+  return `<div class="tbl-wrap"><table class="log num"><thead><tr><th>Date</th><th>Location · material</th><th>Meter</th><th class="r">Reading</th><th class="r">Target</th><th class="r">RH</th><th class="r">Temp</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+}
+
+const SERIES = ['var(--purple)','var(--green)','var(--info)'];
+function chart(r){
+  const W=620,H=270,l=44,rt=40,t=18,b=40, max=60;
+  const x=i=>l+(W-l-rt)*i/(JOB.days.length-1), y=v=>t+(H-t-b)*(1-v/max);
+  let s='';
+  [0,20,40,60].forEach(v=>{ s+=`<line x1="${l}" y1="${y(v)}" x2="${W-rt}" y2="${y(v)}" stroke="var(--line)"/><text x="${l-8}" y="${y(v)+4}" text-anchor="end" font-size="12" fill="var(--muted)">${v}</text>`; });
+  s+=`<line x1="${l}" y1="${y(JOB.target)}" x2="${W-rt}" y2="${y(JOB.target)}" stroke="var(--muted)" stroke-dasharray="5 4"/><text x="${W-rt+6}" y="${y(JOB.target)+4}" font-size="12" fill="var(--muted)">dry ${JOB.target}</text>`;
+  JOB.days.forEach((d,i)=>{ const miss=r.readings[i].every(v=>v==null); s+=`<text x="${x(i)}" y="${H-14}" text-anchor="middle" font-size="12" fill="${miss?'var(--warn-ink)':'var(--muted)'}" font-weight="${miss?600:400}">${d}${miss?' · not logged':''}</text>`; });
+  r.points.forEach((pt,j)=>{
+    const pts=JOB.days.map((d,i)=>r.readings[i][j]==null?null:[x(i),y(r.readings[i][j])]).filter(Boolean);
+    s+=`<polyline fill="none" stroke="${SERIES[j]}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="${pts.map(p=>p.join(',')).join(' ')}"/>`;
+    const f=pts[0], e=pts[pts.length-1];
+    s+=`<circle cx="${e[0]}" cy="${e[1]}" r="4" fill="${SERIES[j]}"/>`;
+    s+=`<text x="${f[0]+6}" y="${f[1]-8}" font-size="12" fill="var(--ink)">${r.readings[0][j]}</text>`;
+    const li=pts.length-1; s+=`<text x="${e[0]+8}" y="${e[1]+4}" font-size="12" fill="var(--ink)">${r.readings[li][j]}</text>`;
+  });
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Moisture content by day, ${r.name}">${s}</svg>`;
+}
+
+function roomPlan(r){
+  const sc=18, pad=56, w=r.L*sc, h=r.W*sc, W=w+pad*2, H=h+pad*2, ox=pad, oy=pad;
+  const sk=r.sketch; let s='';
+  s+=`<rect x="${ox}" y="${oy}" width="${w}" height="${h}" fill="var(--sheet)" stroke="var(--ink)" stroke-width="3"/>`;
+  // wet wall highlight
+  if(sk.wet==='top') s+=`<rect x="${ox}" y="${oy}" width="${w}" height="${h*.22}" fill="var(--purple-light)" opacity=".8"/>`;
+  if(sk.wet==='right') s+=`<rect x="${ox+w*.78}" y="${oy}" width="${w*.22}" height="${h}" fill="var(--purple-light)" opacity=".8"/>`;
+  s+=`<rect x="${ox}" y="${oy}" width="${w}" height="${h}" fill="none" stroke="var(--ink)" stroke-width="3"/>`;
+  // dimensions
+  s+=`<text x="${ox+w/2}" y="${oy-16}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink-2)">${fmtFt(r.L)}</text>`;
+  s+=`<text x="${ox+w+18}" y="${oy+h/2}" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink-2)" transform="rotate(90 ${ox+w+18} ${oy+h/2})">${fmtFt(r.W)}</text>`;
+  s+=`<text x="${ox+w/2}" y="${oy+h+26}" text-anchor="middle" font-size="13" fill="var(--muted)">${area(r)} SF floor · ${lf(r)} LF walls · ${esc(r.floor)}</text>`;
+  // door
+  const [dx,dy]=sk.door; s+=`<rect x="${ox+dx*w-(dx===0?2:16)}" y="${oy+dy*h-(dy===0?2:16)}" width="${dx===0?4:32}" height="${dy===0?4:32}" fill="var(--sheet)"/>`;
+  // moisture points
+  sk.mps.forEach(([px,py],i)=>{ s+=`<circle cx="${ox+px*w}" cy="${oy+py*h}" r="11" fill="var(--purple)"/><text x="${ox+px*w}" y="${oy+py*h+4}" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">${i+1}</text>`; });
+  // equipment
+  sk.eq.forEach(([k,px,py])=>{ s+=`<rect x="${ox+px*w-16}" y="${oy+py*h-11}" width="32" height="22" rx="3" fill="var(--green-light)" stroke="var(--green)" stroke-width="2"/><text x="${ox+px*w}" y="${oy+py*h+4}" text-anchor="middle" font-size="11" font-weight="700" fill="var(--green)">${k}</text>`; });
+  return `<svg class="plan" viewBox="0 0 ${W} ${H}" role="img" aria-label="Floor plan of ${r.name}">${s}</svg>`;
+}
+
+function unitPlan(){
+  const rec=ROOMS[1], off=ROOMS[0], sc=22, pad=60;
+  const rw=rec.L*sc, rh=rec.W*sc, ow=off.L*sc, oh=off.W*sc;
+  const W=rw+ow+pad*2, H=rh+pad*2, ox=pad, oy=pad; let s='';
+  s+=`<rect x="${ox}" y="${oy}" width="${rw}" height="${rh}" fill="var(--sheet)" stroke="var(--ink)" stroke-width="4"/>`;
+  s+=`<rect x="${ox+rw}" y="${oy}" width="${ow}" height="${oh}" fill="var(--sheet)" stroke="var(--ink)" stroke-width="4"/>`;
+  s+=`<line x1="${ox+rw}" y1="${oy+4}" x2="${ox+rw}" y2="${oy+oh-4}" stroke="var(--red)" stroke-width="6" stroke-linecap="round" opacity=".85"/>`;
+  s+=`<text x="${ox+rw/2}" y="${oy+rh/2-6}" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">Rec Room</text><text x="${ox+rw/2}" y="${oy+rh/2+18}" text-anchor="middle" font-size="14" fill="var(--muted)">${area(rec)} SF</text>`;
+  s+=`<text x="${ox+rw+ow/2}" y="${oy+oh/2-6}" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)">Home Office</text><text x="${ox+rw+ow/2}" y="${oy+oh/2+18}" text-anchor="middle" font-size="14" fill="var(--muted)">${area(off)} SF</text>`;
+  s+=`<text x="${ox+rw/2}" y="${oy-18}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink-2)">${fmtFt(rec.L)}</text>`;
+  s+=`<text x="${ox+rw+ow/2}" y="${oy-18}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink-2)">${fmtFt(off.L)}</text>`;
+  s+=`<text x="${ox-18}" y="${oy+rh/2}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink-2)" transform="rotate(-90 ${ox-18} ${oy+rh/2})">${fmtFt(rec.W)}</text>`;
+  s+=`<text x="${ox+rw+ow+18}" y="${oy+oh/2}" text-anchor="middle" font-size="14" font-weight="600" fill="var(--ink-2)" transform="rotate(90 ${ox+rw+ow+18} ${oy+oh/2})">${fmtFt(off.W)}</text>`;
+  s+=`<text x="${ox+rw}" y="${oy+oh+30}" text-anchor="middle" font-size="12" font-weight="600" fill="var(--red)">shared wall · supply line failure</text>`;
+  return `<svg class="plan" viewBox="0 0 ${W} ${H}" role="img" aria-label="Unit 107 floor plan">${s}</svg>`;
+}
+
+function scopeTable(r){
+  return `<div class="tbl-wrap"><table class="log scope num"><thead><tr><th>#</th><th>Cat.</th><th>Line of work</th><th class="r">Qty</th><th>Unit</th><th>Evidence</th><th>Status</th></tr></thead><tbody>${
+    r.scope.map((l,i)=>`<tr><td class="d">${i+1}</td><td class="cat">${l[0]}</td><td>${esc(l[1])}</td><td class="r val">${l[2]}</td><td class="mu">${l[3]}</td><td class="ev">${l[4].map(e=>e.endsWith('*')?`<span class="gap">${e.slice(0,-1)} · photo not supplied</span>`:e).join(', ')}</td><td><span class="chip done">Confirmed</span></td></tr>`).join('')
+  }</tbody></table></div>`;
+}
+
+function equipCards(r){
+  return `<div class="equip">${r.equipment.map(u=>`<div class="eq"><div class="ph"><img src="${photoSrc(u.photo)}" alt="${u.tag}"><span class="tag">${u.photo}</span></div><div class="b"><div class="n">${esc(u.name)}</div><div class="s">${u.tag} · ${esc(u.place)}</div><div class="io"><span>In ${u.in}</span><span>Out ${u.out}</span></div><div class="days">${u.days} days on site</div></div></div>`).join('')}</div>`;
+}
+
+function meterShots(r){
+  return `<div class="meters">${r.meterShots.map(m=>`<div><div class="ph"><img src="${photoSrc(m.id)}" alt="${m.id}"></div><div class="c">${m.id} · ${esc(m.c)}</div></div>`).join('')}</div>`;
+}
+
+const SIG_DANA = `<svg viewBox="0 0 320 80" aria-label="Signature, Dana Whitfield"><path d="M12 58 C 30 10, 48 10, 44 40 C 40 66, 60 62, 74 40 C 84 24, 86 30, 84 48 C 82 62, 96 60, 112 36 C 124 20, 128 38, 122 54 C 118 66, 140 52, 158 34 C 172 20, 178 34, 172 50 C 168 62, 200 44, 228 38 C 256 32, 280 40, 306 30" fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/></svg>`;
+const SIG_LUIS = `<svg viewBox="0 0 320 80" aria-label="Signature, Luis Ferreira"><path d="M10 60 C 24 14, 40 8, 38 34 C 36 56, 26 70, 44 60 C 70 44, 56 18, 72 24 C 92 30, 80 60, 100 54 C 120 48, 130 30, 150 36 C 170 42, 160 60, 190 50 C 220 40, 250 48, 300 32" fill="none" stroke="var(--ink)" stroke-width="2.6" stroke-linecap="round"/></svg>`;
+
+/* ---------- pages ---------- */
+function coverPage(){
+  const recMissing = missingDays(ROOMS[1]);
+  return `<section class="page" id="cover">
+    <div class="head"><a class="brand" href="#cover"><img src="assets/rocketplan-logo.png" alt="RocketPlan"></a><div class="meta">Prepared by<br><b>${JOB.contractor}</b></div></div>
+    <hr class="rule-strong">
+    <div><div class="eyebrow">Invoice Backup Package</div><h1 class="title" style="margin-top:8px">${JOB.address}</h1><p class="sub">${JOB.type} · ${JOB.city} · ${ROOMS.map(r=>r.name).join(', ')}</p></div>
+    <hr class="rule">
+    <div class="facts">
+      <div class="fact"><div class="k">Claim number</div><div class="v"><b>${JOB.claim}</b></div></div>
+      <div class="fact"><div class="k">Customer</div><div class="v"><b>${JOB.customer}</b></div></div>
+      <div class="fact"><div class="k">Insurer / adjuster</div><div class="v">${JOB.carrier} · ${JOB.adjuster}</div></div>
+      <div class="fact"><div class="k">Property</div><div class="v">${JOB.address}, ${JOB.city} ${JOB.postal}</div></div>
+      <div class="fact"><div class="k">Date of loss</div><div class="v">${JOB.lossDate}</div></div>
+      <div class="fact"><div class="k">Project</div><div class="v">${JOB.projectNo} · Sep 3 – Sep 8, 2026</div></div>
+      <div class="fact"><div class="k">Cause of loss</div><div class="v">${JOB.cause} · Category ${JOB.category}, Class ${JOB.cls}</div></div>
+      <div class="fact"><div class="k">Package generated</div><div class="v">${JOB.generated}</div></div>
+    </div>
+    <hr class="rule">
+    <div>
+      <div class="kicker" style="margin-bottom:8px">Contents · 8 components</div>
+      <table class="toc">
+        <tr><td>1</td><td class="name"><a href="#loss">Loss &amp; customer info</a></td><td class="desc">Claim, property, cause, rooms affected, unit plan</td><td class="st"><span class="pill ok">Included</span></td></tr>
+        <tr><td>2</td><td class="name"><a href="#office-photos">Photos + IR</a></td><td class="desc">${totalPhotos} photos · ${totalPairs} IR pairs · captured Sep 3 – Sep 7, filed by room</td><td class="st"><span class="pill ok">Included</span></td></tr>
+        <tr><td>3</td><td class="name"><a href="#office-drying">Drying logs</a></td><td class="desc">${totalReadings} readings over 4 days · dry standard ${JOB.target} % WME</td><td class="st"><span class="pill warn">Rec Room Day 4 not logged</span></td></tr>
+        <tr><td>4</td><td class="name"><a href="#loss-plan">Sketch</a></td><td class="desc">Unit plan and both rooms, measured on site in feet and inches</td><td class="st"><span class="pill ok">Included</span></td></tr>
+        <tr><td>5</td><td class="name"><a href="#office-scope">Scope of work</a></td><td class="desc">${scopeCount} lines, each tied to its evidence photo · AI draft, confirmed by PM</td><td class="st"><span class="pill ok">Confirmed</span></td></tr>
+        <tr><td>6</td><td class="name"><a href="#office-equip">Equipment logs</a></td><td class="desc">${units.length} units · ${unitDays} unit-days · in Sep 3, out Sep 7</td><td class="st"><span class="pill ok">Included</span></td></tr>
+        <tr><td>7</td><td class="name"><a href="#wa">Work Authorization</a></td><td class="desc">Signed by customer on site, ${JOB.waSigned}</td><td class="st"><span class="pill ok">Signed</span></td></tr>
+        <tr><td>8</td><td class="name"><a href="#coc">Certificate of Completion</a></td><td class="desc">Sent to customer by email ${JOB.cocSent}</td><td class="st"><span class="pill warn">Awaiting signature</span></td></tr>
+      </table>
+    </div>
+    <div class="notice"><b>Open items flagged by RocketPlan</b>
+      <ul>
+        <li>Rec Room drying log: Day 4 (${recMissing.join(', ')}) readings not logged. The log shows the gap rather than a filled value.</li>
+        <li>Certificate of Completion awaiting the customer's signature. It is added to this package automatically when signed.</li>
+        <li>Scope line "Final clean, home office" cites photo O-12, which was not supplied with the capture.</li>
+      </ul>
+    </div>
+    <div class="stamp">Shared as a link · <code>${JOB.link}</code> · opens in any browser, no login · kept current by RocketPlan</div>
+    ${foot('Page 1 of 10')}
+  </section>`;
+}
+
+function lossPage(){
+  return `<section class="page" id="loss">
+    <div><div class="eyebrow">1 · Loss &amp; customer info</div><h2 class="h2" style="margin-top:6px">Residential water loss, two rooms affected</h2></div>
+    <div class="facts">
+      <div class="fact"><div class="k">Customer</div><div class="v"><b>${JOB.customer}</b><small>${JOB.customerEmail}</small></div></div>
+      <div class="fact"><div class="k">Property</div><div class="v">${JOB.address}<small>${JOB.city} ${JOB.postal} · single family, unit</small></div></div>
+      <div class="fact"><div class="k">Insurer</div><div class="v">${JOB.carrier}<small>Claim ${JOB.claim}</small></div></div>
+      <div class="fact"><div class="k">Adjuster</div><div class="v">${JOB.adjuster}<small>${JOB.adjusterEmail}</small></div></div>
+      <div class="fact"><div class="k">Contractor</div><div class="v">${JOB.contractor}<small>Project manager ${JOB.pm}</small></div></div>
+      <div class="fact"><div class="k">Project</div><div class="v">${JOB.projectNo}<small>Started ${JOB.start} · completed ${JOB.end}</small></div></div>
+      <div class="fact"><div class="k">Date of loss</div><div class="v">${JOB.lossDate}<small>Reported by phone, job created from the call</small></div></div>
+      <div class="fact"><div class="k">Cause of loss</div><div class="v">${JOB.cause}<small>Clean water source · Category ${JOB.category} · Class ${JOB.cls}</small></div></div>
+    </div>
+    <hr class="rule">
+    <div class="two" id="loss-plan">
+      <div><div class="sect-h">Unit 107 · floor plan</div><p class="note" style="margin:4px 0 10px">Measured on site with RocketSketch. Wall lengths in feet and inches; floor areas feed the scope quantities.</p>${unitPlan()}</div>
+      <div>
+        <div class="sect-h">Rooms affected</div>
+        <div class="tbl-wrap" style="margin-top:10px"><table class="log num" style="min-width:0"><thead><tr><th>Room</th><th>Size</th><th class="r">Floor</th><th class="r">Walls</th></tr></thead><tbody>
+          ${ROOMS.map(r=>`<tr><td><b>${r.name}</b><br><span style="color:var(--muted);font-size:13px">${esc(r.floor)} · wet at ${esc(r.wall.split(' (')[0].toLowerCase())}</span></td><td>${r.dims}</td><td class="r">${area(r)} SF</td><td class="r">${lf(r)} LF</td></tr>`).join('')}
+        </tbody></table></div>
+        <p class="note">Water entered both rooms from the supply line in the wall they share. Each room has its own photos, IR pairs, drying log, scope and equipment log on the pages that follow.</p>
+      </div>
+    </div>
+    ${foot('Page 2 of 10')}
+  </section>`;
+}
+
+function waPage(){
+  return `<section class="page" id="wa">
+    <div><div class="eyebrow">7 · Work Authorization</div><h2 class="h2" style="margin-top:6px">Authorization to perform emergency mitigation</h2><p class="sub" style="font-size:16px">${JOB.address}, ${JOB.city} · Project ${JOB.projectNo} · Form WA-0311</p></div>
+    <hr class="rule">
+    <div class="terms">
+      <p><b>Authorization.</b> The undersigned owner or agent authorizes ${JOB.contractor} to enter the property at ${JOB.address} and perform water mitigation, drying, demolition of unsalvageable materials and related cleaning as described in the scope of work, beginning ${JOB.start}.</p>
+      <p><b>Insurance.</b> The owner directs the insurer, ${JOB.carrier}, to pay ${JOB.contractor} directly for the work under claim ${JOB.claim}. Any deductible, depreciation or amount not covered by the policy remains the owner's responsibility.</p>
+      <p><b>Access and equipment.</b> Drying equipment stays on site until readings meet the dry standard. The owner agrees to keep the equipment running and not to move it. Daily readings and photos are recorded in this package.</p>
+      <p><b>Payment.</b> Invoices are due 30 days from the date of invoice. This authorization and the Certificate of Completion are sent to the adjuster with the invoice backup.</p>
+    </div>
+    <div class="sig-row">
+      <div class="sig"><div class="k">Customer</div><div class="line">${SIG_DANA}</div><div class="who">${JOB.customer} · Homeowner</div><div class="when">Signed on site, ${JOB.waSigned} · signed on the technician's phone</div></div>
+      <div class="sig"><div class="k">Contractor representative</div><div class="line">${SIG_LUIS}</div><div class="who">${JOB.pm} · Project Manager</div><div class="when">${JOB.waSigned}</div></div>
+    </div>
+    <div class="stamp">Deductible collected by card at signing through RocketPay · receipt saved to the job</div>
+    ${foot('Page 3 of 10')}
+  </section>`;
+}
+
+function roomPhotosPage(r, pageNo){
+  const captioned = r.pairs.filter(p=>p.spot!=null), rest = r.pairs.filter(p=>p.spot==null);
+  return `<section class="page" id="${r.id}-photos">
+    <div class="head"><div><div class="eyebrow room">Unit 107 · ${r.name}</div><h2 class="h2" style="margin-top:6px">Photos with IR pairs</h2></div><div class="meta">${photoCount(r)} photos · ${r.pairs.length} IR pairs · captured ${r.pairs[0].time.split(',')[0]}<br>Each IR frame is the same angle as its photo. Spot temperature from the thermal camera; % WME from the pin meter at that point.</div></div>
+    <div class="pairs">${captioned.map(pairBlock).join('')}</div>
+    ${rest.length?`<div><div class="sect-h">Additional pairs, same wall</div><div class="grid3" style="margin-top:10px">${rest.map(p=>`<div><div class="pair" style="gap:6px"><div class="ph"><img src="${photoSrc(p.id)}" alt="${p.id}"><span class="tag">${p.id}</span></div><div class="ph ir"><img src="${photoSrc(p.id+'-IR')}" alt="${p.id} thermal"><span class="tag">IR</span></div></div><div class="c"><b>${p.id}</b> · ${esc(p.cap)}</div></div>`).join('')}</div></div>`:''}
+    <div><div class="sect-h">Progress and completion photos</div><div style="height:10px"></div>${progressGrid(r)}</div>
+    ${foot(`Page ${pageNo} of 10`)}
+  </section>`;
+}
+
+function roomDryingPage(r, pageNo){
+  const last = r.readings.filter(d=>d.some(v=>v!=null)).length-1;
+  const finals = r.readings[last];
+  const atStd = finals.filter(v=>v<=JOB.target).length;
+  let summary;
+  if(r.id==='office') summary = `Drywall and subfloor at or below the ${JOB.target} % dry standard on ${JOB.days[last]}; carpet and pad at ${finals[1]} %, two points above. Equipment removed ${JOB.equipOut.replace(', 2026','')}.`;
+  else summary = `Readings fell every logged day. ${JOB.days[3]} (Day 4) was not logged, so the log cannot confirm the ${JOB.target} % standard for this room. Last logged: drywall ${finals[0]} %, floor ${finals[1]} % on ${JOB.days[last]}.`;
+  return `<section class="page" id="${r.id}-drying">
+    <div class="head"><div><div class="eyebrow room">Unit 107 · ${r.name}</div><h2 class="h2" style="margin-top:6px">Drying log &amp; sketch</h2></div><div class="meta">Sep 3 – Sep 6 · dry standard ${JOB.target} % WME<br>Readings by ${JOB.pm}, daily at 10 AM · ${r.points.map(p=>p.meter).filter((v,i,a)=>a.indexOf(v)===i).join(' and ').toLowerCase()} meter</div></div>
+    ${dryingTable(r)}
+    <div class="two">
+      <div><div class="sect-h">Moisture content, % WME <span class="legend">${r.points.map((p,j)=>`<span style="--c:${SERIES[j]}">${esc(p.n.split(' · ')[0])}</span>`).join('')}</span></div>${chart(r)}<p class="note">${summary}</p></div>
+      <div><div class="sect-h">Sketch · ${r.name} ${r.dims}</div>${roomPlan(r)}<p class="note">1–${r.sketch.mps.length}: moisture monitoring points · AM air mover · DH dehumidifier · shaded: wet area from IR. Wall lengths from RocketSketch.</p></div>
+    </div>
+    <div><div class="sect-h">Meter &amp; equipment photos <span class="legend">One photo per logged reading in RocketDry; four shown here</span></div><div style="height:10px"></div>${meterShots(r)}</div>
+    ${foot(`Page ${pageNo} of 10`)}
+  </section>`;
+}
+
+function roomScopePage(r, pageNo){
+  const ud = r.equipment.reduce((a,u)=>a+u.days,0);
+  return `<section class="page" id="${r.id}-scope">
+    <div class="head"><div><div class="eyebrow room">Unit 107 · ${r.name}</div><h2 class="h2" style="margin-top:6px">Scope of work</h2></div><div class="meta">${r.scope.length} lines · drafted by RocketScope AI from the photos, IR and readings<br>Reviewed and confirmed by ${JOB.pm}</div></div>
+    ${scopeTable(r)}
+    <p class="note">Quantities come from the sketch: ${r.name} ${area(r)} SF floor, ${lf(r)} LF walls. WTR water mitigation · DRY drywall · FCC floor covering · FNC finish carpentry · PNT painting · CLN cleaning.</p>
+    <hr class="rule">
+    <div class="head" id="${r.id}-equip"><div><div class="eyebrow">6 · Equipment logs</div><h3 class="h2" style="font-size:22px;margin-top:6px">${r.name} · ${r.equipment.length} unit${r.equipment.length>1?'s':''} · ${ud} unit-days</h3></div><div class="meta">Prescribed by RocketEquipment AI for ${area(r)} SF, Class ${JOB.cls}<br>Placed Sep 3, removed Sep 7 after the final readings</div></div>
+    ${equipCards(r)}
+    ${foot(`Page ${pageNo} of 10`)}
+  </section>`;
+}
+
+function cocPage(){
+  const off=ROOMS[0], rec=ROOMS[1];
+  return `<section class="page" id="coc">
+    <div><div class="eyebrow">8 · Certificate of Completion</div><h2 class="h2" style="margin-top:6px;font-size:34px">Work completed and accepted</h2><p class="sub" style="font-size:16px">${JOB.address}, ${JOB.city} · Project ${JOB.projectNo} · Form COC-0311</p></div>
+    <hr class="rule">
+    <div class="cert-facts">
+      <div class="fact"><div class="k">Work started</div><div class="v">${JOB.start}</div></div>
+      <div class="fact"><div class="k">Equipment removed</div><div class="v">${JOB.equipOut}</div></div>
+      <div class="fact"><div class="k">Work completed</div><div class="v">${JOB.end}</div></div>
+      <div class="fact"><div class="k">Rooms</div><div class="v">${ROOMS.map(r=>r.name).join(', ')}</div></div>
+      <div class="fact"><div class="k">Scope lines completed</div><div class="v">${scopeCount} of ${scopeCount}</div></div>
+      <div class="fact"><div class="k">Final moisture</div><div class="v">Home Office at dry standard<small>carpet &amp; pad ${off.readings[3][1]} % on Sep 6 · Rec Room Day 4 reading not logged</small></div></div>
+    </div>
+    <hr class="rule">
+    <div class="terms">
+      <p>${JOB.contractor} certifies that the mitigation and repair work described in the scope of work for this project has been completed, that affected materials were dried as recorded in the drying logs in this package, and that drying equipment was removed on ${JOB.equipOut}.</p>
+      <p>The customer confirms that the work has been completed to their satisfaction and the property has been left in acceptable condition. This certificate does not waive any warranty on workmanship.</p>
+    </div>
+    <div class="sig-row">
+      <div class="sig"><div class="k">Customer</div><div class="line"><div class="pending">Awaiting signature · request emailed ${JOB.cocSent}</div></div><div class="who">${JOB.customer} · Homeowner</div><div class="when">This page is updated in the package automatically when signed</div></div>
+      <div class="sig"><div class="k">Contractor representative</div><div class="line">${SIG_LUIS}</div><div class="who">${JOB.pm} · Project Manager</div><div class="when">${JOB.cocContractor}</div></div>
+    </div>
+    ${foot('Page 10 of 10')}
+  </section>`;
+}
+
+document.getElementById('pkg').innerHTML = [
+  coverPage(), lossPage(), waPage(),
+  roomPhotosPage(ROOMS[0],4), roomDryingPage(ROOMS[0],5), roomScopePage(ROOMS[0],6),
+  roomPhotosPage(ROOMS[1],7), roomDryingPage(ROOMS[1],8), roomScopePage(ROOMS[1],9),
+  cocPage()
+].join('');
+</script>
+
+</body></html>
